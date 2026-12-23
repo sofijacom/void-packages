@@ -1,7 +1,7 @@
 # Template file for 'uhd'
 pkgname=uhd
 version=4.11.0.0
-revision=1
+revision=2
 build_wrksrc=host
 build_style=cmake
 configure_args="-DCMAKE_BUILD_TYPE=None -DENABLE_MAN_PAGE_COMPRESSION=OFF"
@@ -12,7 +12,7 @@ _devel_depends="libusb-devel boost-devel-minimal protobuf-devel grpc-devel
  ncurses-devel"
 makedepends="$_devel_depends libboost_unit_test_framework"
 short_desc="Ettus USRP Hardware driver library"
-maintainer="Remi Pommarel <repk@triplefau.lt>"
+maintainer="Orphaned <orphan@voidlinux.org>"
 license="GPL-3.0-or-later"
 homepage="https://files.ettus.com/manual/"
 changelog="https://raw.githubusercontent.com/EttusResearch/uhd/master/CHANGELOG"

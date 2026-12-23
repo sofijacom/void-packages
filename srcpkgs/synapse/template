@@ -1,6 +1,6 @@
 # Template file for 'synapse'
 pkgname=synapse
-version=1.166.0
+version=1.167.1
 revision=1
 build_style=python3-pep517
 build_helper=rust
@@ -26,7 +26,7 @@ license="AGPL-3.0-or-later"
 homepage="https://element-hq.github.io/synapse"
 changelog="https://raw.githubusercontent.com/element-hq/synapse/develop/CHANGES.md"
 distfiles="https://github.com/element-hq/synapse/archive/refs/tags/v${version}.tar.gz"
-checksum=26ebf74f5c06224a017cd64cc8bcbbaa0b21414f1d029138ffdd72d4076299a1
+checksum=eb9775da33e49ad758b4c8ddc626f96ac6289d4f261957ed1d08d67c39764d12
 
 system_accounts="synapse"
 synapse_homedir="/var/lib/synapse"
